@@ -31,7 +31,7 @@
     "react-dom": "^18.3.1",
     "sonner": "^1.7.2",
     "stripe": "^17.5.0",
-    "supabase": "^2.81.3",
+    "supabase": "^2.122.1",
     "tabler-icons-react": "^1.56.0",
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7"
@@ -48,7 +48,6 @@
     "typescript": "^5"
   },
   "overrides": {
-    "tar": "7.5.11",
     "glob": "10.5.0",
     "brace-expansion@^1.0.0": "1.1.12",
     "brace-expansion@^2.0.0": "2.0.2",
