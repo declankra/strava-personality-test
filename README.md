@@ -6,7 +6,7 @@
 
 A personality analysis app that reads your Strava activity titles and matches you with one of six distinct athlete personalities, from the "Data Enthusiast" to the "Storyteller". Complete with custom avatar generation and viral sharing features.
 
-[Try it out →](https://www.athletepersonalitytest.com)
+[Try it out →](https://strava-personality-test.vercel.app)
 
 ## Why I Built This
 

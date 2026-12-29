@@ -78,7 +78,7 @@ function ResultContent() {
       share_type: typeof navigator.share !== 'undefined' ? 'native' : 'clipboard'
     });
     const emojis = personalityEmojis[personalityType as keyof typeof personalityEmojis] || '🎉';
-    const shareText = `I'm a ${personalityType}! ${emojis}\n\nWhat do your Strava posts say about you?? 🤔\n\nTake the test now to find out! 🎉\nhttps://athletepersonalitytest.com `;
+    const shareText = `I'm a ${personalityType}! ${emojis}\n\nWhat do your Strava posts say about you?? 🤔\n\nTake the test now to find out! 🎉\n${process.env.NEXT_PUBLIC_BASE_URL} `;
 
     if (navigator.share) {
       try {
