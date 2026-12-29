@@ -4,7 +4,7 @@
 
 **Why**: because (1) people use Strava post titles to tell their story day-by-day and (2) people love being analyzed and (3) sharing fun results with friends
 
-**Domain**: athletepersonalitytest.com
+**Domain**: strava-personality-test.vercel.app
 
 **Name**: Athlete Personality Test
 
@@ -98,11 +98,11 @@ The goal is to preserve the existing clean, minimal foundation while adding live
 6. Footer section
     1. link in bottom left that says ‘Made by Declan’ {Declan links to www.declankramper.com)
 
-[athletepersonalitytest.com/analyze](http://athletepersonalitytest.com/analyze) → analysis page as the results are being loaded
+[strava-personality-test.vercel.app/analyze](https://strava-personality-test.vercel.app/analyze) → analysis page as the results are being loaded
 
 - shows progress bar with fun animation
 
-[athletepersonalitytest.com/result](http://athletepersonalitytest.com/result) → results page that returns the user’s test results
+[strava-personality-test.vercel.app/result](https://strava-personality-test.vercel.app/result) → results page that returns the user’s test results
 
 1. Top section = Result
     1. Result Title (name of personality) - Centered
@@ -115,7 +115,7 @@ The goal is to preserve the existing clean, minimal foundation while adding live
 
 **NEW SECTION - BEHIND STRIPE PAYWALL:**
 
-[athletepersonalitytest.com/personalized-character](http://athletepersonalitytest.com/personalized-character) → results page for the Strava Athlete Character
+[strava-personality-test.vercel.app/personalized-character](https://strava-personality-test.vercel.app/personalized-character) → results page for the Strava Athlete Character
 
 Strava Character - Create Your Personalized Athlete Character, powered by Strava
 
